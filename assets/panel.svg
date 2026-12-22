@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="100" viewBox="0 0 120 100"><title>An interface switching between light and dark themes</title>
+<g stroke="#1a2233" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="2.25">
+<g transform="rotate(-5 53 50)">
+ <rect x="12" y="15" width="90" height="64" rx="5" fill="#fffffb"/>
+ <path d="M56 15h42q4 0 4 5v54q0 5-5 5H56Z" fill="#293454"/>
+ <path d="M12 28h90" />
+ <path d="M20 22h.5m6 0h.5m6 0h.5" stroke-width="3.4"/>
+ <g transform="translate(34 52)">
+  <circle r="9" fill="#ffe263"/>
+  <path d="M0 -16v3m0 26v3m-16-16h3m26 0h3M-11-11l2 2m18 18 2 2m-22 0 2-2M9-9l2-2"/>
+ </g>
+ <path d="M82 37a12 12 0 1 0 8 19 13 13 0 0 1-8-19Z" fill="#ffec8c" stroke="#ffec8c"/>
+ <path d="M68 39h2m-1-1v2m21 4h3m-1.5-1.5v3" stroke="#fcfcfe"/>
+</g>
+<rect x="59" y="66" width="53" height="24" rx="12" fill="#8faef4"/>
+<circle cx="98" cy="78" r="8" fill="white"/>
+<path d="M70 78h8" stroke="#f0f5ff" stroke-width="3"/>
+</g></svg>
