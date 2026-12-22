@@ -1,6 +1,8 @@
-<a href="https://flexlabs.in/"><picture><source media="(max-width: 720px)" srcset="assets/drawing-small.webp"><img src="assets/drawing.webp" width="100%" alt="Dasham Khurana, full-stack developer. A sketch of how a broker’s coverage data becomes a DOCX or PDF proposal."></picture></a>
+<a href="https://flexlabs.in/"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 720px)" srcset="assets/automation-small-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/automation-still.svg"><source media="(max-width: 720px)" srcset="assets/automation-small.svg"><img src="assets/automation.svg" width="100%" alt="Dasham Khurana · Python Automation Developer. A Python function turns coverage data into a finished proposal."></picture></a>
 
-I’m Dasham, a full-stack developer based in India. I’ve been building software since **2023**. I run [FlexLabs](https://flexlabs.in/) and work with clients on web apps, APIs and automation tools.
+I’m Dasham, a **Python automation developer** who also builds **full-stack web apps**. I’ve been building software since 2023 and run [FlexLabs](https://flexlabs.in/) from India.
+
+I write Python to collect data, process documents and connect APIs. When a team needs to run those jobs themselves, I build the dashboard or desktop app they use.
 
 [Client work](#client-work) · [Projects](#my-projects) · [Skills](#skills) · [Contact](https://flexlabs.in/#sign)
 
@@ -12,12 +14,12 @@ I’m Dasham, a full-stack developer based in India. I’ve been building softwa
 
 *Automation Developer · 2025–2026*
 
-I worked on agentic workflows and developed software, backend services and APIs for a US insurance-broker SaaS.
+I developed backend software, APIs and agentic workflows for a US insurance-broker SaaS. One of my projects turned a broker’s coverage data into a proposal.
 
-- **AI proposals** · I built a Python and Flask service that uses Gemini to fill DOCX and PDF proposal templates with a client’s coverage data.
-- **Integrations** · I brought Outlook mail and calendar (Microsoft Graph), Google and LinkedIn into one API. It finds open time slots and books meetings.
+- **AI proposals** · My Python service uses Flask and Gemini to fill the broker’s DOCX and PDF templates.
+- **Integrations** · I built a single API for Outlook mail and calendar via Microsoft Graph, Google and LinkedIn. It finds free time slots and books meetings.
 - **Document processing** · My OCR and extraction API handles PDFs, DOCX files, images and spreadsheets. It processes large files in chunks.
-- **Other services** · I built a logo scraper, a document service and a Stripe checkout flow, and packaged the backend with Docker.
+- **Other services** · I added a logo scraper, a document service and Stripe checkout. I packaged the backend with Docker.
 
 <img align="right" src="assets/comparison.svg" width="95" alt="">
 
@@ -25,7 +27,7 @@ I worked on agentic workflows and developed software, backend services and APIs 
 
 *Sole Developer · 2026*
 
-An online gaming group wanted to compare two of its sites side by side. My Flask dashboard combines Ahrefs data with live AI analysis to compare content, performance, E-E-A-T and backlinks.
+I built a Flask dashboard for an online gaming group. It puts two sites side by side and combines Ahrefs data with live AI analysis of content, performance, E-E-A-T and backlinks.
 
 <img align="right" src="assets/healthcare.svg" width="95" alt="">
 
@@ -49,7 +51,7 @@ I built a React and Vite admin panel with authentication, client management, rec
 
 *In development since April 2026*
 
-Nexus is my Flask application for running scraping jobs. It queues tasks and processes them in the background.
+When I start a scrape in Nexus, the Flask app puts it in a queue. A background job handles the scrape so the web request can finish without waiting for it.
 
 ### FlexLabs
 
@@ -67,13 +69,13 @@ I built [flexlabs.in](https://flexlabs.in/) and its [automated blog](https://fle
 
 <a href="https://github.com/dasham-j/Delta"><picture><source media="(max-width: 720px)" srcset="assets/delta-small.png"><img src="assets/delta.png" width="100%" alt="Delta speed chart for two simulated laps. The orange driver is faster on the straights and slower in the tight corners."></picture></a>
 
-The orange car is faster on the straight, but the blue car carries more speed through the corner. I built Delta to line up Formula 1 telemetry by distance so I can compare drivers at the same point on the track. The chart shows two simulated laps.
+Orange is faster on the straight. Blue carries more speed through the corner. I built Delta to line up Formula 1 laps by distance and compare speed, time gaps and cornering. It uses OpenF1 telemetry. This chart shows two simulated laps.
 
 [View Delta on GitHub](https://github.com/dasham-j/Delta) · Next.js, ECharts, Python and FastAPI
 
 ### ClipboardPin · A second paste shortcut
 
-<a href="https://github.com/dasham-j/ClipBoardPin"><picture><source media="(max-width: 720px)" srcset="assets/clipboardpin-small.webp"><img src="assets/clipboardpin.webp" width="100%" alt="ClipboardPin on macOS with sample clips, a pinned link and a pinned Git command. Control V opens the menu."></picture></a>
+<a href="https://github.com/dasham-j/ClipBoardPin"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 720px)" srcset="assets/clips-small-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/clips-still.svg"><source media="(max-width: 720px)" srcset="assets/clips-small.svg"><img src="assets/clips.svg" width="100%" alt="ClipboardPin on macOS with sample clips. Pressing Control V opens a history of copied text and images."></picture></a>
 
 I copy a link, then a quote, and now I need the link again. I built ClipboardPin, a macOS clipboard manager, so <kbd>⌃ V</kbd> brings up my history right under the pointer. Pins survive a restart, and <kbd>⌘ V</kbd> still pastes as usual.
 
@@ -81,14 +83,22 @@ I copy a link, then a quote, and now I need the link again. I built ClipboardPin
 
 ### MemoryLeak
 
-My hackathon team and I built [MemoryLeak](https://github.com/dasham-j/MemoryLeak), an open-source framework for testing AI agents. It checks whether an agent leaks private data or takes actions it wasn’t authorized to take.
+My hackathon team and I built [MemoryLeak](https://github.com/dasham-j/MemoryLeak), an open-source framework for testing AI agents. We test for data leaks, prompt injection, memory poisoning and unauthorized payments.
 
 ## Skills
 
-- **Backend** · Python, Flask, FastAPI, Node.js, REST APIs, job queues and Docker.
-- **Interfaces** · React, TypeScript, Vite, Next.js, ECharts and design systems.
-- **AI and automation** · Agentic workflows, Gemini, OCR, web search, document extraction and proposal generation.
-- **Integrations** · Microsoft Graph, Google Sheets, LinkedIn, Stripe and Ahrefs.
-- **Desktop apps** · Swift, SwiftUI and AppKit for macOS, plus Windows app packaging.
+<picture><source media="(max-width: 720px)" srcset="assets/toolbox-small.svg"><img src="assets/toolbox.svg" width="100%" alt="Python automation with Playwright, web scraping, job queues and OCR. AI workflows with Gemini, agents and document extraction. Backend with Flask, FastAPI, Node.js, SQL, Docker and REST APIs. Frontend with React, TypeScript, Vite, Next.js and ECharts. Integrations with Google Sheets, Microsoft Graph, LinkedIn, Stripe and Ahrefs. Desktop apps with Swift, SwiftUI, AppKit and Windows packaging."></picture>
 
-I’m available for freelance projects. [Send me a brief](https://flexlabs.in/#sign) or [read my writing](https://flexlabs.in/blog/).
+<details>
+<summary>More about my tools</summary>
+
+- **Automation** · I use Python and Playwright for web scraping and browser testing, and OCR and Gemini for document workflows.
+- **Web apps** · I build APIs with Flask, FastAPI and Node.js, design interfaces with React and TypeScript, and use ECharts for interactive data.
+- **Infrastructure** · I package services with Docker and run scheduled jobs on Linux with systemd. I work with PostgreSQL, SQLite and Git.
+- **Desktop** · I build native macOS interfaces with SwiftUI and AppKit and package tools for Windows.
+
+</details>
+
+I’m open to freelance and product work. [Send me a brief](https://flexlabs.in/#sign) · [Read my writing](https://flexlabs.in/blog/)
+
+<a href="https://flexlabs.in/#sign"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 720px)" srcset="assets/contact-small-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/contact-still.svg"><source media="(max-width: 720px)" srcset="assets/contact-small.svg"><img src="assets/contact.svg" width="100%" alt="Have a task to automate? Tell me how you do it today. Get in touch through FlexLabs."></picture></a>
